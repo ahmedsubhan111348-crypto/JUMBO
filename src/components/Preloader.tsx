@@ -50,10 +50,10 @@ export function Preloader({onComplete}: PreloaderProps) {
             transition={{duration: 0.55, ease: [0.16, 1, 0.3, 1]}}
             className="relative flex flex-col items-center text-center"
           >
-            <span className="font-hero text-5xl sm:text-7xl font-normal tracking-[0.08em] text-[#171717] dark:text-white">
+            <span className="font-hero text-5xl sm:text-7xl font-normal tracking-[0.04em] text-[#171717] dark:text-white">
               {FIVE_FAST_FOOD_CONFIG.name}
             </span>
-            <span className="mt-3 font-highlight text-xs font-bold tracking-[0.24em] uppercase text-[#681B20] dark:text-[#EBCB8B]">
+            <span className="mt-3 font-display text-sm sm:text-base font-normal tracking-[0.14em] uppercase text-[#681B20] dark:text-[#EBCB8B]">
               {FIVE_FAST_FOOD_CONFIG.tagline}
             </span>
 

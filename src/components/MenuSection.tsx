@@ -61,7 +61,7 @@ export function MenuSection({cart, onAddToCart}: MenuSectionProps) {
         {/* Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div>
-            <div className="flex flex-wrap items-center gap-2 font-highlight text-xs font-bold tracking-[0.18em] uppercase text-[#F26722] dark:text-[#FF671F]">
+            <div className="flex flex-wrap items-center gap-2 font-display text-sm font-normal tracking-[0.12em] uppercase text-[#F26722] dark:text-[#FF671F]">
               <span>Menu Collection</span>
               <span aria-hidden="true" className="text-[#686868]/45 dark:text-white/40">
                 ·
@@ -175,7 +175,7 @@ export function MenuSection({cart, onAddToCart}: MenuSectionProps) {
                           )}
                         </div>
 
-                        <h3 className="mt-2.5 font-display uppercase tracking-[0.02em] text-xl sm:text-[1.4rem] font-bold text-[#171717] dark:text-white leading-tight">
+                        <h3 className="mt-2.5 font-display uppercase tracking-[0.02em] text-xl sm:text-[1.45rem] font-normal text-[#171717] dark:text-white leading-tight">
                           {item.name}
                         </h3>
 

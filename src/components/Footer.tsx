@@ -59,7 +59,7 @@ export function Footer({onOpenCart}: FooterProps) {
 
           {/* Quick Navigation */}
           <div className="lg:col-span-2">
-            <h3 className="font-highlight text-xs uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B] font-bold">
+            <h3 className="font-display text-sm uppercase tracking-[0.12em] text-[#681B20] dark:text-[#EBCB8B] font-normal">
               Navigation
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -82,7 +82,7 @@ export function Footer({onOpenCart}: FooterProps) {
 
           {/* Menu Categories */}
           <div className="lg:col-span-3">
-            <h3 className="font-highlight text-xs uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B] font-bold">
+            <h3 className="font-display text-sm uppercase tracking-[0.12em] text-[#681B20] dark:text-[#EBCB8B] font-normal">
               Our Menu
             </h3>
             <ul className="mt-4 space-y-2.5">
@@ -105,7 +105,7 @@ export function Footer({onOpenCart}: FooterProps) {
 
           {/* Configurable Contact & Socials */}
           <div className="lg:col-span-3 space-y-4">
-            <h3 className="font-highlight text-xs uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B] font-bold">
+            <h3 className="font-display text-sm uppercase tracking-[0.12em] text-[#681B20] dark:text-[#EBCB8B] font-normal">
               Location & Channels
             </h3>
             <div className="flex items-start gap-2.5 text-sm text-[#686868] dark:text-white/75">

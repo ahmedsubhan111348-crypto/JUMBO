@@ -83,7 +83,7 @@ export function AboutSection() {
               viewport={{once: true, margin: '-80px'}}
               transition={{duration: 0.65, ease: [0.16, 1, 0.3, 1]}}
             >
-              <div className="flex flex-wrap items-center gap-2 font-highlight text-xs font-bold tracking-[0.18em] uppercase text-[#F26722] dark:text-[#FF671F]">
+              <div className="flex flex-wrap items-center gap-2 font-display text-sm font-normal tracking-[0.12em] uppercase text-[#F26722] dark:text-[#FF671F]">
                 <span>About Our Brand</span>
                 <span aria-hidden="true" className="text-[#686868]/45 dark:text-white/40">
                   ·
@@ -99,7 +99,7 @@ export function AboutSection() {
                 className="mt-4 text-[clamp(2.35rem,4.3vw,3.9rem)]"
               />
 
-              <p className="mt-5 font-highlight text-lg sm:text-xl font-bold uppercase tracking-[0.04em] text-[#681B20] dark:text-[#EBCB8B] leading-snug">
+              <p className="mt-5 font-display text-xl sm:text-2xl font-normal uppercase tracking-[0.04em] text-[#681B20] dark:text-[#EBCB8B] leading-snug">
                 {FIVE_FAST_FOOD_CONFIG.aboutStory.headline}
               </p>
 
@@ -113,7 +113,7 @@ export function AboutSection() {
                   <div className="font-highlight text-xs uppercase tracking-[0.14em] text-[#686868] dark:text-white/50">
                     Signature Focus
                   </div>
-                  <div className="mt-1.5 font-display uppercase tracking-[0.03em] text-base font-bold text-[#171717] dark:text-white">
+                  <div className="mt-1.5 font-display uppercase tracking-[0.03em] text-base font-normal text-[#171717] dark:text-white">
                     Burgers, Parathas & Fries
                   </div>
                 </div>
@@ -129,7 +129,7 @@ export function AboutSection() {
                   <div className="font-highlight text-xs uppercase tracking-[0.14em] text-[#686868] dark:text-white/50">
                     Ordering Flow
                   </div>
-                  <div className="mt-1.5 font-display uppercase tracking-[0.03em] text-base font-bold text-[#171717] dark:text-white">
+                  <div className="mt-1.5 font-display uppercase tracking-[0.03em] text-base font-normal text-[#171717] dark:text-white">
                     Direct WhatsApp Order
                   </div>
                 </div>

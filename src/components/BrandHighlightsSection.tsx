@@ -58,7 +58,7 @@ export function BrandHighlightsSection() {
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div>
-            <div className="font-highlight text-xs font-bold uppercase tracking-[0.18em] text-[#F26722] dark:text-[#EBCB8B]">
+            <div className="font-display text-sm font-normal uppercase tracking-[0.12em] text-[#F26722] dark:text-[#EBCB8B]">
               Why Choose {FIVE_FAST_FOOD_CONFIG.name}
             </div>
             <AnimatedHeading
@@ -94,7 +94,7 @@ export function BrandHighlightsSection() {
                     {highlight.metric}
                   </span>
                 </div>
-                <h3 className="mt-3 font-display uppercase tracking-[0.02em] text-xl font-bold text-[#171717] dark:text-white leading-tight">
+                <h3 className="mt-3 font-display uppercase tracking-[0.02em] text-xl font-normal text-[#171717] dark:text-white leading-tight">
                   {highlight.title}
                 </h3>
               </div>
@@ -128,7 +128,7 @@ export function BrandHighlightsSection() {
                     {item.category}
                   </div>
                   <div className="mt-1 flex items-center justify-between gap-2">
-                    <h3 className="font-display uppercase tracking-[0.02em] text-base sm:text-lg font-bold text-white truncate">
+                    <h3 className="font-display uppercase tracking-[0.02em] text-base sm:text-lg font-normal text-white truncate">
                       {item.title}
                     </h3>
                     <span className="font-highlight text-sm font-bold text-[#FF671F] shrink-0 tabular-nums">

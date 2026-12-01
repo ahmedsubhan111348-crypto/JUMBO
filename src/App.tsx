@@ -213,7 +213,7 @@ function RestaurantExperience() {
             <div className="liquid-glass-nav rounded-2xl px-4 py-2.5 flex items-center gap-3 shadow-2xl">
               <ShoppingBag className="w-4 h-4 text-[#F26722] dark:text-[#EBCB8B] shrink-0" />
               <span className="font-sans text-xs sm:text-sm text-[#171717] dark:text-white max-w-[200px] sm:max-w-[260px] truncate">
-                Added <strong className="font-display font-bold uppercase tracking-[0.02em]">{toastItem}</strong>
+                Added <strong className="font-display font-normal uppercase tracking-[0.02em]">{toastItem}</strong>
               </span>
               <button
                 type="button"

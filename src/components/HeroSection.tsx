@@ -165,7 +165,7 @@ export function HeroSection({ready, onExploreMenu, onOrderNow}: HeroSectionProps
           <div className="lg:col-span-6 flex flex-col items-start">
             <div
               ref={kickerRef}
-              className="flex flex-wrap items-center gap-2.5 font-highlight text-xs sm:text-sm font-bold tracking-[0.2em] uppercase text-[#681B20] dark:text-[#EBCB8B]"
+              className="flex flex-wrap items-center gap-2.5 font-display text-sm sm:text-base font-normal tracking-[0.12em] uppercase text-[#681B20] dark:text-[#EBCB8B]"
             >
               <span>{FIVE_FAST_FOOD_CONFIG.name}</span>
               <span aria-hidden="true" className="text-[#686868]/45 dark:text-white/40">
@@ -176,7 +176,7 @@ export function HeroSection({ready, onExploreMenu, onOrderNow}: HeroSectionProps
 
             <h1
               ref={headlineRef}
-              className="mt-4 font-hero text-[clamp(3.85rem,7.5vw,6.75rem)] leading-[0.88] tracking-[-0.015em] uppercase text-[#171717] dark:text-white"
+              className="mt-4 font-hero font-normal text-[clamp(3.6rem,7.1vw,6.25rem)] leading-[0.95] tracking-[0.01em] uppercase text-[#171717] dark:text-white"
             >
               <span className="hero-line block">CRAVINGS</span>
               <span className="hero-line block">DESERVE</span>
@@ -292,7 +292,7 @@ export function HeroSection({ready, onExploreMenu, onOrderNow}: HeroSectionProps
                       <Sparkles className="w-3 h-3 shrink-0" />
                       <span>House Flagship</span>
                     </div>
-                    <div className="font-display uppercase tracking-[0.02em] text-base sm:text-lg font-bold text-[#171717] dark:text-white truncate">
+                    <div className="font-display uppercase tracking-[0.02em] text-base sm:text-lg font-normal text-[#171717] dark:text-white truncate">
                       Jumbo Special Burger + Fries + Drink
                     </div>
                   </div>

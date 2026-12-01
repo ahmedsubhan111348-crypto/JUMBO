@@ -42,7 +42,7 @@ export function SpecialOffersSection({onAddToCart}: SpecialOffersSectionProps) {
             transition={{duration: 0.6, ease: [0.16, 1, 0.3, 1]}}
             className="lg:col-span-5"
           >
-            <div className="flex items-center gap-2 font-highlight text-xs font-bold uppercase tracking-[0.18em] text-[#681B20] dark:text-[#EBCB8B]">
+            <div className="flex items-center gap-2 font-display text-sm font-normal uppercase tracking-[0.12em] text-[#681B20] dark:text-[#EBCB8B]">
               <Flame className="w-4 h-4 text-[#F26722] dark:text-[#FF671F]" />
               <span>Special Offers & House Specials</span>
             </div>
@@ -53,7 +53,7 @@ export function SpecialOffersSection({onAddToCart}: SpecialOffersSectionProps) {
               className="mt-4 text-[clamp(2.35rem,4.4vw,4rem)]"
             />
 
-            <p className="mt-4 font-highlight text-sm sm:text-base font-bold uppercase tracking-[0.1em] text-[#F26722] dark:text-[#FF671F]">
+            <p className="mt-4 font-display text-lg sm:text-xl font-normal uppercase tracking-[0.06em] text-[#F26722] dark:text-[#FF671F]">
               BIG FLAVOURS. BIGGER CRAVINGS.
             </p>
 
@@ -69,7 +69,7 @@ export function SpecialOffersSection({onAddToCart}: SpecialOffersSectionProps) {
                 <div className="font-highlight text-[11px] font-bold uppercase tracking-[0.16em] text-[#F26722] dark:text-[#FF671F]">
                   OUR SPECIAL
                 </div>
-                <div className="mt-1 font-display uppercase tracking-[0.02em] text-xl font-bold text-[#171717] dark:text-white">
+                <div className="mt-1 font-display uppercase tracking-[0.02em] text-xl font-normal text-[#171717] dark:text-white">
                   Jumbo Special Burger + Fries + Drink
                 </div>
                 <div className="mt-1 font-highlight text-xl font-bold text-[#F26722] dark:text-[#FF671F] tabular-nums">
@@ -113,7 +113,7 @@ export function SpecialOffersSection({onAddToCart}: SpecialOffersSectionProps) {
                     <Sparkles className="w-3.5 h-3.5" />
                     <span>Complete Meal Experience</span>
                   </div>
-                  <div className="mt-1 text-base sm:text-lg font-bold text-[#171717] dark:text-white">
+                  <div className="mt-1 font-display uppercase tracking-[0.02em] text-base sm:text-lg font-normal text-[#171717] dark:text-white">
                     Burgers, Parathas & Fries Made to Crave
                   </div>
                 </div>
@@ -144,7 +144,7 @@ export function SpecialOffersSection({onAddToCart}: SpecialOffersSectionProps) {
                   )}
                 </div>
 
-                <h3 className="mt-3 font-display uppercase tracking-[0.02em] text-xl sm:text-[1.4rem] font-bold text-[#171717] dark:text-white leading-tight">
+                <h3 className="mt-3 font-display uppercase tracking-[0.02em] text-xl sm:text-[1.45rem] font-normal text-[#171717] dark:text-white leading-tight">
                   {offer.name}
                 </h3>
                 <p className="mt-2 font-sans text-sm text-[#686868] dark:text-white/70 leading-relaxed line-clamp-2">

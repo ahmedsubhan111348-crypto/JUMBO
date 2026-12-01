@@ -172,10 +172,10 @@ export function CartDrawer({
                   <ShoppingBag className="w-4 h-4" />
                 </div>
                 <div>
-                  <h2 className="font-display uppercase tracking-[0.03em] text-lg font-bold text-[#171717] dark:text-white">
+                  <h2 className="font-display uppercase tracking-[0.03em] text-xl font-normal text-[#171717] dark:text-white">
                     Your Order
                   </h2>
-                  <p className="font-highlight text-xs font-semibold text-[#681B20] dark:text-[#EBCB8B]">
+                  <p className="font-display uppercase tracking-[0.08em] text-xs font-normal text-[#681B20] dark:text-[#EBCB8B]">
                     {FIVE_FAST_FOOD_CONFIG.name}
                   </p>
                 </div>
@@ -198,7 +198,7 @@ export function CartDrawer({
                   <div className="w-14 h-14 rounded-2xl liquid-glass-subtle flex items-center justify-center text-[#F26722] dark:text-[#EBCB8B]">
                     <ShoppingBag className="w-6 h-6" />
                   </div>
-                  <h3 className="mt-4 text-lg font-bold text-[#171717] dark:text-white">
+                  <h3 className="mt-4 font-display uppercase tracking-[0.03em] text-xl font-normal text-[#171717] dark:text-white">
                     Your bag is empty
                   </h3>
                   <p className="mt-1.5 text-sm text-[#686868] dark:text-white/65 max-w-xs">
@@ -233,7 +233,7 @@ export function CartDrawer({
                         </div>
 
                         <div className="flex-1 min-w-0">
-                          <h3 className="font-display uppercase tracking-[0.02em] text-base font-bold text-[#171717] dark:text-white truncate">
+                          <h3 className="font-display uppercase tracking-[0.02em] text-base font-normal text-[#171717] dark:text-white truncate">
                             {item.name}
                           </h3>
                           <div className="mt-0.5 text-sm text-[#F26722] dark:text-[#FF671F] font-highlight font-bold tabular-nums">
@@ -295,7 +295,7 @@ export function CartDrawer({
                     onSubmit={handleCheckout}
                     className="pt-4 border-t border-[#F5E7D2] dark:border-white/12 space-y-4"
                   >
-                    <div className="text-xs font-bold uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B]">
+                    <div className="font-display text-sm font-normal uppercase tracking-[0.12em] text-[#681B20] dark:text-[#EBCB8B]">
                       Order Details
                     </div>
 

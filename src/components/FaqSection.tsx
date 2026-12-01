@@ -14,7 +14,7 @@ export function FaqSection() {
     >
       <div className="relative z-10 max-w-4xl mx-auto px-5 sm:px-8">
         <div className="text-center">
-          <div className="font-highlight text-xs font-bold uppercase tracking-[0.18em] text-[#F26722] dark:text-[#EBCB8B]">
+          <div className="font-display text-sm font-normal uppercase tracking-[0.12em] text-[#F26722] dark:text-[#EBCB8B]">
             Frequently Asked Questions
           </div>
           <AnimatedHeading
@@ -44,7 +44,7 @@ export function FaqSection() {
                   onClick={() => setOpenId(isOpen ? '' : item.id)}
                   className="w-full px-6 py-5 flex items-center justify-between gap-4 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F26722] dark:focus-visible:ring-[#EBCB8B] rounded-[22px]"
                 >
-                  <span className="font-display uppercase tracking-[0.02em] text-lg sm:text-xl font-bold text-[#171717] dark:text-white">
+                  <span className="font-display uppercase tracking-[0.02em] text-lg sm:text-xl font-normal text-[#171717] dark:text-white">
                     {item.question}
                   </span>
                   <ChevronDown

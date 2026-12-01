@@ -27,7 +27,7 @@ export function ReviewsSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-5 sm:px-8">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <div className="font-highlight text-xs font-bold uppercase tracking-[0.18em] text-[#F26722] dark:text-[#EBCB8B]">
+            <div className="font-display text-sm font-normal uppercase tracking-[0.12em] text-[#F26722] dark:text-[#EBCB8B]">
               Customer Testimonials
             </div>
             <AnimatedHeading
@@ -100,7 +100,7 @@ export function ReviewsSection() {
                 </div>
 
                 <div className="pt-5 border-t border-[#F5E7D2] dark:border-white/12">
-                  <div className="font-display uppercase tracking-[0.03em] text-base font-bold text-[#171717] dark:text-white">
+                  <div className="font-display uppercase tracking-[0.03em] text-base font-normal text-[#171717] dark:text-white">
                     {item.author}
                   </div>
                   <div className="mt-1 flex flex-wrap items-center gap-2 font-highlight text-xs text-[#686868] dark:text-white/60">

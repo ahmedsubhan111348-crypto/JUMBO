@@ -2,8 +2,8 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --font-hero: "Bebas Neue", "Oswald", sans-serif;
-  --font-display: "Oswald", "Bebas Neue", sans-serif;
+  --font-hero: "Anton", sans-serif;
+  --font-display: "Anton", sans-serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-highlight: "Space Grotesk", "Inter", sans-serif;
   --font-mono: "Space Grotesk", ui-monospace, monospace;
@@ -73,6 +73,12 @@
   ::selection {
     background-color: var(--jb-accent-orange);
     color: #ffffff;
+  }
+
+  .font-hero,
+  .font-display {
+    font-weight: 400;
+    font-synthesis: none;
   }
 }
 

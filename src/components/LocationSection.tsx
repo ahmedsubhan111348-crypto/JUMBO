@@ -110,7 +110,7 @@ function InteractiveRestaurantMap({
         <div className="w-12 h-12 rounded-2xl bg-[#FFF1E4] dark:bg-[#29130F] border border-[#F5E7D2] dark:border-[#EBCB8B]/30 flex items-center justify-center text-[#F26722] dark:text-[#EBCB8B]">
           <MapPin className="w-5 h-5" />
         </div>
-        <h3 className="mt-4 text-lg font-bold text-[#171717] dark:text-white">
+        <h3 className="mt-4 font-display uppercase tracking-[0.03em] text-xl font-normal text-[#171717] dark:text-white">
           {FIVE_FAST_FOOD_CONFIG.name}
         </h3>
         <p className="mt-1.5 text-sm text-[#686868] dark:text-white/70 max-w-sm">
@@ -183,7 +183,7 @@ export function LocationSection({onOpenCart}: LocationSectionProps) {
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div>
-            <div className="flex flex-wrap items-center gap-2 font-highlight text-xs font-bold tracking-[0.18em] uppercase text-[#F26722] dark:text-[#FF671F]">
+            <div className="flex flex-wrap items-center gap-2 font-display text-sm font-normal tracking-[0.12em] uppercase text-[#F26722] dark:text-[#FF671F]">
               <span>Location & Contact</span>
               <span aria-hidden="true" className="text-[#686868]/45 dark:text-white/40">
                 ·
@@ -253,11 +253,11 @@ export function LocationSection({onOpenCart}: LocationSectionProps) {
                     <MapPin className="w-7 h-7" />
                   </div>
 
-                  <span className="mt-5 font-highlight text-xs font-bold uppercase tracking-[0.2em] text-[#681B20] dark:text-[#EBCB8B]">
+                  <span className="mt-5 font-display text-sm font-normal uppercase tracking-[0.14em] text-[#681B20] dark:text-[#EBCB8B]">
                     Google Maps Integration Ready
                   </span>
 
-                  <h3 className="mt-2 font-display uppercase tracking-[0.03em] text-2xl sm:text-3xl font-bold text-[#171717] dark:text-white">
+                  <h3 className="mt-2 font-display uppercase tracking-[0.03em] text-2xl sm:text-3xl font-normal text-[#171717] dark:text-white">
                     {FIVE_FAST_FOOD_CONFIG.name} Location Pin
                   </h3>
 
@@ -279,11 +279,11 @@ export function LocationSection({onOpenCart}: LocationSectionProps) {
           <div className="lg:col-span-5 liquid-glass shimmer-border rounded-[28px] p-7 sm:p-9 flex flex-col justify-between gap-8">
             <div className="space-y-7">
               <div>
-                <div className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B]">
+                <div className="flex items-center gap-2.5 font-display text-sm font-normal uppercase tracking-[0.1em] text-[#681B20] dark:text-[#EBCB8B]">
                   <MapPin className="w-4 h-4 text-[#F26722] dark:text-[#FF671F]" />
                   <span>Storefront Address</span>
                 </div>
-                <p className="mt-2.5 text-lg font-bold text-[#171717] dark:text-white leading-snug">
+                <p className="mt-2.5 font-display uppercase tracking-[0.02em] text-xl font-normal text-[#171717] dark:text-white leading-snug">
                   {FIVE_FAST_FOOD_CONFIG.name}
                 </p>
                 <p className="mt-1 text-sm text-[#686868] dark:text-white/75 leading-relaxed">
@@ -293,7 +293,7 @@ export function LocationSection({onOpenCart}: LocationSectionProps) {
               </div>
 
               <div className="pt-6 border-t border-[#F5E7D2] dark:border-white/12">
-                <div className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B]">
+                <div className="flex items-center gap-2.5 font-display text-sm font-normal uppercase tracking-[0.1em] text-[#681B20] dark:text-[#EBCB8B]">
                   <Clock className="w-4 h-4 text-[#F26722] dark:text-[#FF671F]" />
                   <span>Opening Hours</span>
                 </div>
@@ -304,7 +304,7 @@ export function LocationSection({onOpenCart}: LocationSectionProps) {
               </div>
 
               <div className="pt-6 border-t border-[#F5E7D2] dark:border-white/12">
-                <div className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B]">
+                <div className="flex items-center gap-2.5 font-display text-sm font-normal uppercase tracking-[0.1em] text-[#681B20] dark:text-[#EBCB8B]">
                   <Phone className="w-4 h-4 text-[#F26722] dark:text-[#FF671F]" />
                   <span>Phone & Inquiries</span>
                 </div>
@@ -315,7 +315,7 @@ export function LocationSection({onOpenCart}: LocationSectionProps) {
               </div>
 
               <div className="pt-6 border-t border-[#F5E7D2] dark:border-white/12">
-                <div className="flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.16em] text-[#681B20] dark:text-[#EBCB8B]">
+                <div className="flex items-center gap-2.5 font-display text-sm font-normal uppercase tracking-[0.1em] text-[#681B20] dark:text-[#EBCB8B]">
                   <MessageCircle className="w-4 h-4 text-[#F26722] dark:text-[#FF671F]" />
                   <span>WhatsApp Ordering</span>
                 </div>
