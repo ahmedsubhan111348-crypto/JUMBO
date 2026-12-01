@@ -1,0 +1,6 @@
+{
+  "name": "Jumbo Bites Restaurant",
+  "description": "Jumbo Bites Restaurant in Model Town, Gujranwala — Big Bites. Bigger Moments. Explore our digital menu, culinary gallery, and order via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

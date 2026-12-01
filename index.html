@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JUMBO BITES RESTAURANT — Bold Flavours. Fresh Moments.</title>
+    <meta
+      name="description"
+      content="Cravings deserve the best at Jumbo Bites Restaurant. Bold flavours, fresh moments, unforgettable burgers, kabab parathas, zinger wraps, and loaded fries with effortless WhatsApp ordering."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="JUMBO BITES RESTAURANT" />
+    <meta property="og:title" content="JUMBO BITES RESTAURANT — Bold Flavours. Fresh Moments." />
+    <meta
+      property="og:description"
+      content="Cravings deserve the best at Jumbo Bites Restaurant. Bold flavours, fresh moments, unforgettable burgers, kabab parathas, zinger wraps, and loaded fries."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="JUMBO BITES RESTAURANT — Bold Flavours. Fresh Moments." />
+    <meta
+      name="twitter:description"
+      content="Cravings deserve the best at Jumbo Bites Restaurant. Bold flavours, fresh moments, and unforgettable fast food crafted fresh to order."
+    />
+    <meta name="theme-color" content="#FFFFFF" id="theme-color-meta" />
+    <script>
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('jumbo_bites_theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = stored ? stored === 'dark' : prefersDark;
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+          var meta = document.getElementById('theme-color-meta');
+          if (meta) meta.setAttribute('content', isDark ? '#080808' : '#FFFFFF');
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "JUMBO BITES RESTAURANT",
+        "servesCuisine": ["Burgers", "Parathas", "Wraps", "Loaded Fries"],
+        "priceRange": "Rs. 500–1,199"
+      }
+    </script>
+  </head>
+  <body class="antialiased selection:bg-[#F26722] selection:text-white dark:selection:bg-[#FF671F]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
